@@ -54,7 +54,7 @@ export class NetworkManager {
 }
 ```
 
-### 1.3 Game (game.js)
+### 1.3 Game (main.js)
 ```javascript
 class Game {
     constructor() {
